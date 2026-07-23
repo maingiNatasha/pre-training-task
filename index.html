@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Task App</title>
+    </head>
+    <body>
+        <div>
+            <h1>My Tasks</h1>
+            <p>A table displaying previously created tasks</p>
+            <table border="1" cellspacing="0" cellpadding="8">
+                <tr>
+                    <th>No.</th>
+                    <th>Task Title</th>
+                    <th>Status</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Host Portfolio Website</td>
+                    <td>Pending</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Resume Linux Training</td>
+                    <td>Pending</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Complete Pre-training Tasks</td>
+                    <td>In Progress</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Come up with a planning schedule</td>
+                    <td>Complete</td>
+                </tr>
+            </table>
+        </div>
+
+        <div>
+            <h1>Create Task</h1>
+            <form action="#">
+                <label for="title"><b>Title:</b></label>
+                <input id="title" type="text" name="title" placeholder="Enter task title/name" required><br><br>
+
+                <label for="description"><b>Description:</b></label>
+                <input id="description" type="text" name="description" placeholder="Enter description (optional)"><br>
+
+                <p><b>Select Status:</b></p>
+
+                <input type="radio" id="pending" name="status" value="pending" checked>
+                <label for="pending">Pending</label>
+
+                <input type="radio" id="in-progress" name="status" value="inprogress">
+                <label for="in-progress">In Progress</label>
+
+                <input type="radio" id="complete" name="status" value="complete">
+                <label for="complete">Complete</label><br><br>
+
+                <button type="submit">Add Task</button>
+            </form>
+        </div>
+    </body>
+</html>
